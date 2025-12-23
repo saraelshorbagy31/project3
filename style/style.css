@@ -1,0 +1,55 @@
+:root {
+  --primary-color: #000a36;
+  --hover-color: #45a049;
+  --bg-section: #f8f9fa;
+  --dropdown-bg: #ffffff;
+  --dropdown-hover: #f0f0f0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand, .nav-link {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--hover-color) !important;
+}
+
+.dropdown-menu {
+  background-color: var(--dropdown-bg);
+}
+
+.dropdown-item:hover {
+  background-color: var(--dropdown-hover);
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-item .bi {
+  margin-left: 5px;
+}
+
+.section-title {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
